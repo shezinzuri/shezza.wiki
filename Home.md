@@ -1,3 +1,4 @@
 Welcome to the shezza wiki!
-*You **can** combine them*
+Home page with learning topics:
+*You **should** learn markdown*
 
